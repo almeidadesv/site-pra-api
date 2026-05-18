@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="api.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <title>API</title>
+</head>
+<body>
+    <header>
+        <p>API</p>
+        <div>
+            <input type="text" placeholder="Digite o nome da receita" id="idOuNome">
+            <button onclick="buscarReceita ()" class="buscar">Buscar</button>
+        </div>
+    </header>
+    <main>
+        <p class="titulo">AS MELHORES RECEITAS</p>
+            <nav>
+        <div>
+        <img src="" alt="" class="fotodacomida">
+        </div>
+        <div class="info">
+        <p id="nome">Nome da receita:</p>
+        <p id="ingredientes">Ingredientes:</p>
+        <p id="instrucoes">Instruções:</p>
+        <p id="culinaria">Culinária:</p>
+        <div class="botoes">
+        <button class="botao-voltar">Voltar</button>
+        <button class="botao-avancar">Avançar</button>
+        </div>
+        </div>
+        </nav>
+    </main>
+</body>
+</html>
